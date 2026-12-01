@@ -3448,7 +3448,7 @@ Material:
     - _ShadowColor: {r: 0, g: 0, b: 0, a: 1}
     - _ShadowIntensity: {r: 0, g: 1, b: 0, a: 0}
     - _ToLightDir: {r: -0.2588186, g: 0.965926, b: 0.00000004284084, a: 0}
-    - _WindDirection: {r: 0.6862257, g: 0.4574837, b: 0, a: 53.150925}
+    - _WindDirection: {r: 0.5191894, g: 0.3461266, b: 0, a: 12.978714}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
 --- !u!1 &36776627
@@ -35542,7 +35542,7 @@ Material:
     - _ShadowColor: {r: 0, g: 0, b: 0, a: 1}
     - _ShadowIntensity: {r: 0.7, g: 0.3, b: 0, a: 0}
     - _ToLightDir: {r: -0, g: -0, b: -1, a: 0}
-    - _WindDirection: {r: 0.6862257, g: 0.4574837, b: 0, a: 53.150925}
+    - _WindDirection: {r: 0.5191894, g: 0.3461266, b: 0, a: 12.978714}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
 --- !u!1 &321079375
@@ -38773,7 +38773,7 @@ Material:
     - _ShadowColor: {r: 0, g: 0, b: 0, a: 1}
     - _ShadowIntensity: {r: 0, g: 1, b: 0, a: 0}
     - _ToLightDir: {r: -0.25881857, g: 0.96591055, b: 0.005470328, a: 0}
-    - _WindDirection: {r: 0.6862257, g: 0.4574837, b: 0, a: 53.150925}
+    - _WindDirection: {r: 0.5191894, g: 0.3461266, b: 0, a: 12.978714}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
 --- !u!1 &349963480
@@ -39314,7 +39314,7 @@ Material:
     - _ShadowColor: {r: 0, g: 0, b: 0, a: 1}
     - _ShadowIntensity: {r: 0, g: 1, b: 0, a: 0}
     - _ToLightDir: {r: -0.25881857, g: 0.96591055, b: 0.005470328, a: 0}
-    - _WindDirection: {r: 0.6862257, g: 0.4574837, b: 0, a: 53.150925}
+    - _WindDirection: {r: 0.5191894, g: 0.3461266, b: 0, a: 12.978714}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
 --- !u!1 &357084259
@@ -82856,7 +82856,7 @@ Material:
     - _ShadowColor: {r: 0, g: 0, b: 0, a: 1}
     - _ShadowIntensity: {r: 0, g: 1, b: 0, a: 0}
     - _ToLightDir: {r: -0.25881857, g: 0.96591055, b: 0.005470328, a: 0}
-    - _WindDirection: {r: 0.6862257, g: 0.4574837, b: 0, a: 53.150925}
+    - _WindDirection: {r: 0.5191894, g: 0.3461266, b: 0, a: 12.978714}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
 --- !u!1 &783822914
@@ -88037,7 +88037,7 @@ Material:
     - _ShadowColor: {r: 0, g: 0, b: 0, a: 1}
     - _ShadowIntensity: {r: 0, g: 1, b: 0, a: 0}
     - _ToLightDir: {r: -0, g: -0, b: -1, a: 0}
-    - _WindDirection: {r: 0.6862257, g: 0.4574837, b: 0, a: 53.150925}
+    - _WindDirection: {r: 0.5191894, g: 0.3461266, b: 0, a: 12.978714}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
 --- !u!1 &843043499
@@ -93032,7 +93032,7 @@ Material:
     - _ShadowColor: {r: 0, g: 0, b: 0, a: 1}
     - _ShadowIntensity: {r: 0, g: 1, b: 0, a: 0}
     - _ToLightDir: {r: 0.25881863, g: 0.965926, b: -0.00000004656613, a: 0}
-    - _WindDirection: {r: 0.6862257, g: 0.4574837, b: 0, a: 53.150925}
+    - _WindDirection: {r: 0.5191894, g: 0.3461266, b: 0, a: 12.978714}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
 --- !u!1 &877952221
@@ -132560,7 +132560,7 @@ Material:
     - _ShadowColor: {r: 0, g: 0, b: 0, a: 1}
     - _ShadowIntensity: {r: 0, g: 1, b: 0, a: 0}
     - _ToLightDir: {r: -0.2588186, g: 0.965926, b: 0.00000004284084, a: 0}
-    - _WindDirection: {r: 0.6862257, g: 0.4574837, b: 0, a: 53.150925}
+    - _WindDirection: {r: 0.5191894, g: 0.3461266, b: 0, a: 12.978714}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
 --- !u!1 &1207794202
@@ -140070,7 +140070,7 @@ Material:
     - _ShadowColor: {r: 0, g: 0, b: 0, a: 1}
     - _ShadowIntensity: {r: 0, g: 1, b: 0, a: 0}
     - _ToLightDir: {r: -0.2588186, g: 0.965926, b: 0.00000004284084, a: 0}
-    - _WindDirection: {r: 0.6862257, g: 0.4574837, b: 0, a: 53.150925}
+    - _WindDirection: {r: 0.5191894, g: 0.3461266, b: 0, a: 12.978714}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
 --- !u!1 &1282599660
@@ -155877,7 +155877,7 @@ Material:
     - _ShadowColor: {r: 0, g: 0, b: 0, a: 1}
     - _ShadowIntensity: {r: 0, g: 1, b: 0, a: 0}
     - _ToLightDir: {r: 0.5, g: 0.86601156, b: 0.004904613, a: 0}
-    - _WindDirection: {r: 0.6862257, g: 0.4574837, b: 0, a: 53.150925}
+    - _WindDirection: {r: 0.5191894, g: 0.3461266, b: 0, a: 12.978714}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
 --- !u!1 &1454835486
@@ -173035,7 +173035,7 @@ Material:
     - _ShadowColor: {r: 0, g: 0, b: 0, a: 1}
     - _ShadowIntensity: {r: 0, g: 1, b: 0, a: 0}
     - _ToLightDir: {r: 0.5, g: 0.86601156, b: 0.004904613, a: 0}
-    - _WindDirection: {r: 0.6862257, g: 0.4574837, b: 0, a: 53.150925}
+    - _WindDirection: {r: 0.5191894, g: 0.3461266, b: 0, a: 12.978714}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
 --- !u!1 &1609823300
@@ -203463,7 +203463,7 @@ Material:
     - _ShadowColor: {r: 0, g: 0, b: 0, a: 1}
     - _ShadowIntensity: {r: 0, g: 1, b: 0, a: 0}
     - _ToLightDir: {r: 0.25881863, g: 0.965926, b: -0.00000004656613, a: 0}
-    - _WindDirection: {r: 0.6862257, g: 0.4574837, b: 0, a: 53.150925}
+    - _WindDirection: {r: 0.5191894, g: 0.3461266, b: 0, a: 12.978714}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
 --- !u!1 &1905429082
@@ -210526,7 +210526,7 @@ Material:
     - _ShadowColor: {r: 0, g: 0, b: 0, a: 1}
     - _ShadowIntensity: {r: 0, g: 1, b: 0, a: 0}
     - _ToLightDir: {r: -0.2588186, g: 0.965926, b: 0.00000004284084, a: 0}
-    - _WindDirection: {r: 0.6862257, g: 0.4574837, b: 0, a: 53.150925}
+    - _WindDirection: {r: 0.5191894, g: 0.3461266, b: 0, a: 12.978714}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
 --- !u!1 &1970944208
@@ -231119,7 +231119,7 @@ Material:
     - _ShadowColor: {r: 0, g: 0, b: 0, a: 1}
     - _ShadowIntensity: {r: 0, g: 1, b: 0, a: 0}
     - _ToLightDir: {r: -0.25881857, g: 0.96591055, b: 0.005470328, a: 0}
-    - _WindDirection: {r: 0.6862257, g: 0.4574837, b: 0, a: 53.150925}
+    - _WindDirection: {r: 0.5191894, g: 0.3461266, b: 0, a: 12.978714}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
 --- !u!1 &2142519419
