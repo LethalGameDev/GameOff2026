@@ -1,0 +1,421 @@
+fileFormatVersion: 2
+guid: 805fe0051334ce943a18f9c65ff054aa
+ModelImporter:
+  serializedVersion: 24300
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Black_Hardware
+    second: {fileID: 2100000, guid: c50dc794625c5144781a7015cea934e0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Brush
+    second: {fileID: 2100000, guid: 600d43547a1f52e47880f49e86bb2aa9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Bulb_Break_Light
+    second: {fileID: 2100000, guid: 78621d0307dfb3e45bd796f570ea7804, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Bulb_Door_Lights
+    second: {fileID: 2100000, guid: a6b6ec56c630096448eb548b9e121e95, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Bulb_Fog_Light_Rear
+    second: {fileID: 2100000, guid: 5cb766b57ec3b8d4882a8e3775762970, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Bulb_High_Beam_Lights
+    second: {fileID: 2100000, guid: 9ceb53bfc73174c4282db77b27a96041, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Bulb_Indicator_Left
+    second: {fileID: 2100000, guid: 4d9ee9e6b807e79429ae5e0fdb5e9640, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Bulb_Indicator_RIGHT
+    second: {fileID: 2100000, guid: 75358f4de899c4c47abcce72e79331dc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Bulb_Passenger_Cabin_Lights
+    second: {fileID: 2100000, guid: d82d4e50bc687d64ead8112f23dacdfb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Bulb_Reverse_Light
+    second: {fileID: 2100000, guid: fde0be99989ad5b49b2ddf497e8111a6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Bulb_Side_Lamps.001
+    second: {fileID: 2100000, guid: f3168d65fd14ecb44b47b199a3a3d4e3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Bus_Stopping_Sign
+    second: {fileID: 2100000, guid: 41a962882212cc3419f0225482101522, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Casing_Hud_Panel_3
+    second: {fileID: 2100000, guid: 830bb04febbb0e94ba16ab52e34bb782, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Chair
+    second: {fileID: 2100000, guid: 851e5b6cf232df14992d0b75cb35b1e9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Chair_Mounts
+    second: {fileID: 2100000, guid: a169ad222771c7745863ed7c1296cff3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Dial_Casing
+    second: {fileID: 2100000, guid: 15a5f4e9943d5dc428b12930972963b0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Door_Frames
+    second: {fileID: 2100000, guid: 2819ce31987efb14abb2b9597ad3f85c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Door_Parts
+    second: {fileID: 2100000, guid: b622867230320fe46a4beaad0225d744, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Driver_Casing
+    second: {fileID: 2100000, guid: c75370e5af8511c4b89a9c3f2526a029, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Driver_Dials_Glass
+    second: {fileID: 2100000, guid: 4f2033305ae1ae44c9f9096c3a336384, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Driver_Needle_Center
+    second: {fileID: 2100000, guid: cd7a97a416394b548ac277c7e4030d6c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Drivers_Carpet
+    second: {fileID: 2100000, guid: 483751a3b47424247ac82d37dd76af54, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Drivers_Dial_Needle
+    second: {fileID: 2100000, guid: 9505db619ab821449947c88c314a8f5f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Drivers_Wall_Panel
+    second: {fileID: 2100000, guid: d94145297da40784cbf5d9d9e1aff92f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Entrance_Floor
+    second: {fileID: 2100000, guid: e0a0f210aad1a3e42a4dc4a3ac3b03ba, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Exterior_Light_Casing
+    second: {fileID: 2100000, guid: bc7243b453960c84096281c314204be7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Exterior_Main
+    second: {fileID: 2100000, guid: a2feff13eb0c11b4887c46035232555e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Hinge
+    second: {fileID: 2100000, guid: 1c8c26a347bbd7846b05f285ac862fd7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Hud_Dials
+    second: {fileID: 2100000, guid: 613051f0e6c13824c87744e5b8863dc7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Interior_Floor
+    second: {fileID: 2100000, guid: b6ab00f8ee26f3442a8a411e60e75efe, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Light_Casing_Frames
+    second: {fileID: 2100000, guid: 07e2f7b599bea2646a2ec4cb61e0461c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Light_Casing_Frames.001
+    second: {fileID: 2100000, guid: 858e80b1a6f3a4146891baf8362ab1bc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Light_Films
+    second: {fileID: 2100000, guid: db3fbc5f0b05e134e913a5547045f705, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MIrrors
+    second: {fileID: 2100000, guid: ef643ba035c31444c9fc4107839dde1c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Metal_Grips
+    second: {fileID: 2100000, guid: 8e3342b6180ebb443b0134a4a1853f50, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Orange_Light_Glass
+    second: {fileID: 2100000, guid: b611ee1717328dd4eab542fd601a0f3f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Orange_Light_Glass.001
+    second: {fileID: 2100000, guid: 96559b5e79d335541995f6ec57500488, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Passenger_Lights_Blue
+    second: {fileID: 2100000, guid: c1790d0428c922848a493a781bb080a4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Passenger_Lights_White
+    second: {fileID: 2100000, guid: 975b45a6942f9ef4ca06cc4791da1cbb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Passenger_Poles
+    second: {fileID: 2100000, guid: 3c2646e7e8934c942b99906fb3fc9332, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Passenger_Signs
+    second: {fileID: 2100000, guid: 49e7f4ecf6cb76547b55816ef267129f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Rails
+    second: {fileID: 2100000, guid: 86ff06d38c377e5469d7d77a83f861a9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Red_Light_Glass
+    second: {fileID: 2100000, guid: 45959bcf88642514eb04a3bce9fb8b0b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Red_Light_Glass.001
+    second: {fileID: 2100000, guid: cedff097a62cefc48b7ce282d9b183bc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Registration_Plates
+    second: {fileID: 2100000, guid: 8f2b3d0a21be35d42b375636ef144049, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Roof_Dividers
+    second: {fileID: 2100000, guid: 781b61f3a9c83fe4591066e2bc0e6e4e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Roof_Panel
+    second: {fileID: 2100000, guid: c5c3eb430b4d6594a9f0c17159843ee8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Rubber
+    second: {fileID: 2100000, guid: afb131d5bbfc26443a34c5bf4b4d8c26, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Seat_Base
+    second: {fileID: 2100000, guid: 3ac8118233e85a04e8d8b0ac9a163d71, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Sign_Grill
+    second: {fileID: 2100000, guid: 77727bf8b186e3b4b899d1f123fbf7b6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Steering_Wheel
+    second: {fileID: 2100000, guid: 999f97fb650e0f2429db2d21c302a047, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Stop_Button
+    second: {fileID: 2100000, guid: f8e2a154431cc7e41b53b930cc7eb28b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Stop_Button_Casing
+    second: {fileID: 2100000, guid: 58fcf42e57fa2cc429a2f6005b95528d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Underpanel
+    second: {fileID: 2100000, guid: 30ecf20a1ebb32a4f85374da5e490fd3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Vent
+    second: {fileID: 2100000, guid: 302470ce7b808804d8f636d3ae730763, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Wall_Panel
+    second: {fileID: 2100000, guid: d05ac31507a2de8418bcdeb539aaaafc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Wheel_Rims
+    second: {fileID: 2100000, guid: 9e4bd31470be11544983965f7fc983ac, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: White_Light_Glass
+    second: {fileID: 2100000, guid: f60f950e7cc8e6f4ba7f3b5ce32a812f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: White_Light_Glass.001
+    second: {fileID: 2100000, guid: 258b39c8b0b0b79448e4577829e46781, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Window_Frames
+    second: {fileID: 2100000, guid: 4ab12898c12a52d45b1aa5cf824fd6ca, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Windows
+    second: {fileID: 2100000, guid: 5acd1a30b536c13458645e40bc9ad401, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: material_0
+    second: {fileID: 2100000, guid: e7afb02dc0751dc4da10ada0997c3321, type: 2}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+    searchTexturesGlobally: 0
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    generateMeshLods: 0
+    meshLodGenerationFlags: 0
+    maximumMeshLod: -1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
